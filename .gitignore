@@ -1,0 +1,23 @@
+# Environment & secrets (NEVER commit API keys)
+.env
+.env.*
+!.env.example
+
+# Vercel local state
+.vercel
+
+# Dependencies & build artifacts
+node_modules/
+dist/
+build/
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Local verification artifacts
+tmp-*/
+test-results/
+playwright-report/

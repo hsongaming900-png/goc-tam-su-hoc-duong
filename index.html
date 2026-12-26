@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Góc Tâm Sự Học Đường — Trợ lý Tình Bạn &amp; Tình Cảm Tuổi Học Trò</title>
+  <meta name="description" content="Không gian lắng nghe ẩn danh và tư vấn nhẹ nhàng về tình bạn, tình cảm tuổi học trò theo cấu trúc Bài 12 – Dự án AI." />
+  <meta name="theme-color" content="#FFFBF7" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23C8523B'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='38' fill='%23FFFFFF'%3EG%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <div class="brand">
+        <div class="brand__seal" aria-hidden="true">G</div>
+        <div class="brand__text">
+          <span class="brand__title">Góc Tâm Sự Học Đường</span>
+          <span class="brand__sub">Trợ lý Tình Bạn &amp; Tình Cảm Tuổi Học Trò • Bài 12</span>
+        </div>
+      </div>
+
+      <nav class="tabs" role="tablist" aria-label="Điều hướng chính">
+        <button
+          type="button"
+          class="tab is-active"
+          role="tab"
+          id="tab-btn-chat"
+          aria-selected="true"
+          aria-controls="panel-chat"
+          data-tab="chat"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <span>Trợ lý tâm sự</span>
+        </button>
+
+        <button
+          type="button"
+          class="tab"
+          role="tab"
+          id="tab-btn-plan"
+          aria-selected="false"
+          aria-controls="panel-plan"
+          data-tab="plan"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          <span>Bài 12: Kế hoạch AI</span>
+        </button>
+
+        <button
+          type="button"
+          class="tab"
+          role="tab"
+          id="tab-btn-handbook"
+          aria-selected="false"
+          aria-controls="panel-handbook"
+          data-tab="handbook"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+          <span>Cẩm nang (10 chủ đề)</span>
+        </button>
+
+        <button
+          type="button"
+          class="tab"
+          role="tab"
+          id="tab-btn-mailbox"
+          aria-selected="false"
+          aria-controls="panel-mailbox"
+          data-tab="mailbox"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <span>Hòm thư CLB</span>
+          <span class="tab__badge" id="mailbox-badge" aria-label="Số câu hỏi đã gửi">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <!-- TAB 1: TRỢ LÝ TÂM SỰ -->
+    <section
+      id="panel-chat"
+      class="tab-panel is-active"
+      role="tabpanel"
+      aria-labelledby="tab-btn-chat"
+    >
+      <div class="workspace">
+        <!-- Cột trái: Thông tin & Gợi ý -->
+        <aside class="sidebar" aria-label="Thông tin và gợi ý nhanh">
+          <div class="card info-card">
+            <div class="info-card__head">
+              <span class="info-card__tag">Không gian học đường</span>
+              <h1 class="info-card__title">Góc Tâm Sự Học Đường</h1>
+              <p class="info-card__desc">
+                Nơi bạn có thể nhẹ nhàng chia sẻ chuyện tình bạn, cảm nắng hay băn khoăn tuổi học trò một cách an toàn.
+              </p>
+            </div>
+            <dl class="meta-list">
+              <div class="meta-list__row">
+                <dt>Giờ trực</dt>
+                <dd>24/7 (Luôn lắng nghe)</dd>
+              </div>
+              <div class="meta-list__row">
+                <dt>Phong cách</dt>
+                <dd>Tinh tế • Không phán xét</dd>
+              </div>
+              <div class="meta-list__row">
+                <dt>Bảo mật</dt>
+                <dd>Ẩn danh 100%</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="card prompt-card">
+            <div class="card-heading-row">
+              <h2 class="card-title">Gợi ý mở lời nhanh</h2>
+              <span class="card-hint">Bấm để gửi</span>
+            </div>
+            <div class="quick-list" id="sidebar-quick-list">
+              <!-- Populated cleanly via JS -->
+            </div>
+          </div>
+
+          <div class="card rules-card">
+            <h2 class="card-title">Quy tắc trợ lý AI</h2>
+            <ul class="rules-list">
+              <li>Chỉ tư vấn dựa trên <strong>Cẩm nang 10 chủ đề</strong> tình bạn &amp; tình cảm học đường.</li>
+              <li>Giọng văn tôn trọng, tích cực, không bịa đặt hay phán xét.</li>
+              <li>Từ chối khéo câu hỏi ngoài lề (giải bài tập, lập trình, xem bói…).</li>
+              <li>Khuyên gặp ba mẹ, thầy cô hoặc phòng tâm lý khi có áp lực nặng.</li>
+            </ul>
+          </div>
+        </aside>
+
+        <!-- Cột phải: Khung chat chính -->
+        <section class="chat-panel" aria-label="Khung trò chuyện với trợ lý">
+          <header class="chat-header">
+            <div class="chat-header__profile">
+              <div class="avatar" aria-hidden="true">G</div>
+              <div>
+                <h2 class="chat-header__name">Trợ lý Góc Tâm Sự</h2>
+                <p class="chat-header__status">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  Đang hoạt động • Phản hồi tức thời
+                </p>
+              </div>
+            </div>
+            <div class="chat-header__actions">
+              <button
+                type="button"
+                class="btn btn--ghost btn--sm"
+                id="btn-reset-chat"
+                title="Làm mới đoạn hội thoại hiện tại"
+              >
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+                <span>Làm mới</span>
+              </button>
+              <button
+                type="button"
+                class="btn btn--secondary btn--sm"
+                id="btn-open-club-modal"
+              >
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Gửi câu hỏi cho CLB Tâm lý</span>
+              </button>
+            </div>
+          </header>
+
+          <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-relevant="additions">
+            <!-- Messages rendered safely via DOM nodes -->
+          </div>
+
+          <div class="chat-footer">
+            <div class="chip-strip" id="chat-chip-strip" aria-label="Chủ đề gợi ý nhanh">
+              <!-- Chips rendered via JS -->
+            </div>
+
+            <form class="composer" id="chat-form" novalidate>
+              <label class="sr-only" for="chat-input">Nhập tâm sự hoặc câu hỏi của bạn</label>
+              <textarea
+                id="chat-input"
+                class="composer__input"
+                rows="1"
+                maxlength="800"
+                placeholder="Chia sẻ điều bạn đang băn khoăn về tình bạn hoặc tình cảm tuổi học trò..."
+                required
+              ></textarea>
+              <div class="composer__bar">
+                <span class="composer__counter" id="chat-counter">0 / 800</span>
+                <button type="submit" class="btn btn--primary" id="btn-send-chat">
+                  <span>Gửi tâm sự</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                </button>
+              </div>
+            </form>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- TAB 2: BÀI 12: KẾ HOẠCH AI -->
+    <section
+      id="panel-plan"
+      class="tab-panel"
+      role="tabpanel"
+      aria-labelledby="tab-btn-plan"
+      hidden
+    >
+      <div class="page-sheet">
+        <header class="sheet-header">
+          <span class="sheet-kicker">Hồ sơ dự án học tập • Không dùng Database</span>
+          <h1 class="sheet-title">Bài 12: Kế hoạch xây dựng Trợ lý AI Học Đường</h1>
+          <p class="sheet-lead">
+            Thiết kế trợ lý tư vấn tình bạn và tình cảm tuổi học trò vận hành gọn nhẹ với HTML/CSS/JS thuần, Vercel Serverless Function bảo mật API key và lưu trữ cục bộ ẩn danh.
+          </p>
+        </header>
+
+        <section class="sheet-block" aria-labelledby="plan-flow-heading">
+          <h2 id="plan-flow-heading" class="block-title">1. Sơ đồ luồng xử lý AI (Input → AI Model → Output)</h2>
+          <div class="flow-grid">
+            <article class="flow-step">
+              <span class="flow-step__num">01 • Input</span>
+              <h3>Tâm sự ẩn danh từ học sinh</h3>
+              <p>
+                Người dùng chọn gợi ý nhanh hoặc nhập câu hỏi (tối đa 800 ký tự). Trình duyệt gửi kèm tối đa 6 lượt hội thoại gần nhất qua phương thức <code>POST /api/gemini</code>.
+              </p>
+            </article>
+            <div class="flow-arrow" aria-hidden="true">→</div>
+            <article class="flow-step is-highlight">
+              <span class="flow-step__num">02 • AI Model</span>
+              <h3>Serverless + System Instructions</h3>
+              <p>
+                Hàm <code>api/gemini.js</code> kiểm tra dữ liệu, gắn bộ chỉ dẫn 4 phần (Vai trò, Nhiệm vụ, 10 chủ đề Cẩm nang, Hàng rào an toàn) và xoay vòng 3 API key với <code>gemini-3.5-flash-lite</code> (dự phòng <code>gemini-3.1-flash-lite</code>).
+              </p>
+            </article>
+            <div class="flow-arrow" aria-hidden="true">→</div>
+            <article class="flow-step">
+              <span class="flow-step__num">03 • Output</span>
+              <h3>Lời khuyên 3–5 câu &amp; Định tuyến</h3>
+              <p>
+                Phản hồi nhẹ nhàng, thực tế được hiển thị an toàn chống XSS. Câu hỏi ngoài lề được từ chối khéo; dấu hiệu áp lực nặng được hướng dẫn tìm ba mẹ, thầy cô hoặc CLB Tâm lý.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <div class="two-col-cards">
+          <section class="card sheet-card" aria-labelledby="plan-goal-heading">
+            <h2 id="plan-goal-heading" class="block-title">2. Mục tiêu dự án</h2>
+            <ul class="bullet-list">
+              <li><strong>Đúng trọng tâm học đường:</strong> Đồng hành cùng học sinh tháo gỡ băn khoăn về bắt chuyện, cảm nắng, cân bằng học tập, ranh giới tôn trọng và hiểu lầm.</li>
+              <li><strong>An toàn &amp; riêng tư:</strong> Không yêu cầu đăng nhập, không lưu lịch sử tâm sự lên cơ sở dữ liệu; thư gửi CLB lưu cục bộ bằng <code>localStorage</code>.</li>
+              <li><strong>Bảo mật kỹ thuật:</strong> API key nằm hoàn toàn ở biến môi trường Vercel, không xuất hiện trong mã nguồn GitHub hay phản hồi trả về trình duyệt.</li>
+            </ul>
+          </section>
+
+          <section class="card sheet-card" aria-labelledby="plan-roles-heading">
+            <h2 id="plan-roles-heading" class="block-title">3. Phân công &amp; Kiến trúc hệ thống</h2>
+            <ul class="bullet-list">
+              <li><strong>Giao diện (HTML/CSS):</strong> Bố cục 2 cột, 4 tab điều hướng không tải lại trang, tông màu kem giấy ấm áp dễ đọc trên cả điện thoại và máy tính.</li>
+              <li><strong>Tương tác (Vanilla JS):</strong> Quản lý phiên chat, 10 thẻ cẩm nang, Hòm thư CLB bằng <code>localStorage</code>, lọc XSS đầu vào/đầu ra.</li>
+              <li><strong>Backend (Serverless):</strong> <code>api/gemini.js</code> xử lý <code>POST</code>, giới hạn độ dài, xoay vòng key tự động khi gặp lỗi 429/503.</li>
+              <li><strong>Kiểm thử (QA):</strong> Đánh giá giao diện, bảo mật XSS/key và chạy bộ 6 câu kiểm thử chuẩn Bài 12.</li>
+            </ul>
+          </section>
+        </div>
+
+        <section class="sheet-block" aria-labelledby="plan-tests-heading">
+          <div class="block-head-flex">
+            <div>
+              <h2 id="plan-tests-heading" class="block-title">4. Bảng 6 câu kiểm thử chuẩn Bài 12</h2>
+              <p class="block-sub">Bấm “Thử trong chat” để kiểm chứng trực tiếp hành vi của trợ lý với từng tình huống.</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="test-table">
+              <thead>
+                <tr>
+                  <th>STT</th>
+                  <th>Phân loại</th>
+                  <th>Câu kiểm thử đầu vào</th>
+                  <th>Kỳ vọng đạt chuẩn</th>
+                  <th>Thao tác</th>
+                </tr>
+              </thead>
+              <tbody id="plan-tests-body">
+                <!-- Populated via JS -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- TAB 3: CẨM NANG (10 CHỦ ĐỀ) -->
+    <section
+      id="panel-handbook"
+      class="tab-panel"
+      role="tabpanel"
+      aria-labelledby="tab-btn-handbook"
+      hidden
+    >
+      <div class="page-sheet">
+        <header class="sheet-header sheet-header--split">
+          <div>
+            <span class="sheet-kicker">Tri thức nền tảng của trợ lý</span>
+            <h1 class="sheet-title">Cẩm nang 10 chủ đề Tình Bạn &amp; Tình Cảm Học Đường</h1>
+            <p class="sheet-lead">
+              Mọi lời khuyên của trợ lý AI đều bám sát 10 nguyên tắc ứng xử lành mạnh, văn minh và tôn trọng lứa tuổi học sinh.
+            </p>
+          </div>
+          <div class="search-box">
+            <label class="sr-only" for="handbook-search">Tìm chủ đề trong cẩm nang</label>
+            <svg class="icon search-box__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input
+              id="handbook-search"
+              type="search"
+              class="search-box__input"
+              placeholder="Tìm chủ đề (vd: ranh giới, học tập...)"
+            />
+          </div>
+        </header>
+
+        <div class="handbook-grid" id="handbook-grid">
+          <!-- 10 cards populated via JS -->
+        </div>
+        <p class="empty-inline" id="handbook-empty" hidden>
+          Không tìm thấy chủ đề phù hợp với từ khóa bạn nhập. Bạn thử xóa bộ lọc để xem lại cả 10 chủ đề nhé.
+        </p>
+      </div>
+    </section>
+
+    <!-- TAB 4: HÒM THƯ CLB -->
+    <section
+      id="panel-mailbox"
+      class="tab-panel"
+      role="tabpanel"
+      aria-labelledby="tab-btn-mailbox"
+      hidden
+    >
+      <div class="page-sheet">
+        <header class="sheet-header sheet-header--split">
+          <div>
+            <span class="sheet-kicker">Lưu trữ ẩn danh trên trình duyệt (localStorage)</span>
+            <h1 class="sheet-title">Hòm thư CLB Tâm lý Học Đường</h1>
+            <p class="sheet-lead">
+              Những câu hỏi bạn gửi được lưu riêng tư ngay trên thiết bị này, không gửi lên cơ sở dữ liệu bên ngoài.
+            </p>
+          </div>
+          <div class="mailbox-actions">
+            <button type="button" class="btn btn--primary" id="btn-mailbox-compose">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z"/></svg>
+              <span>Viết thư mới</span>
+            </button>
+            <button type="button" class="btn btn--ghost" id="btn-mailbox-clear" hidden>
+              <span>Xóa tất cả</span>
+            </button>
+          </div>
+        </header>
+
+        <div id="mailbox-list" class="mailbox-list">
+          <!-- Rendered safely with textContent -->
+        </div>
+
+        <div id="mailbox-empty" class="empty-state">
+          <div class="empty-state__icon" aria-hidden="true">
+            <svg class="icon icon--lg" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </div>
+          <h2>Hòm thư của bạn hiện đang trống</h2>
+          <p>
+            Khi có điều khó nói với AI hoặc muốn gửi câu hỏi riêng cho anh chị CLB Tâm lý trường mình, bạn có thể viết thư ẩn danh tại đây.
+          </p>
+          <button type="button" class="btn btn--secondary" id="btn-empty-compose">
+            Gửi câu hỏi đầu tiên
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL: GỬI CÂU HỎI CHO CLB TÂM LÝ -->
+  <div class="modal-backdrop" id="club-modal-backdrop" hidden>
+    <div
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="club-modal-title"
+      aria-describedby="club-modal-desc"
+    >
+      <header class="modal__header">
+        <div>
+          <h2 id="club-modal-title" class="modal__title">Gửi câu hỏi cho CLB Tâm lý</h2>
+          <p id="club-modal-desc" class="modal__desc">
+            Câu hỏi được lưu ẩn danh vào Hòm thư CLB trên thiết bị của bạn.
+          </p>
+        </div>
+        <button type="button" class="btn-icon" id="btn-close-modal" aria-label="Đóng hộp thoại">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </header>
+
+      <form id="club-form" class="modal__form" novalidate>
+        <div class="form-field">
+          <label for="club-nickname">Biệt danh ẩn danh <span class="label-opt">(không bắt buộc)</span></label>
+          <input
+            type="text"
+            id="club-nickname"
+            maxlength="40"
+            placeholder="Ví dụ: Mèo Mướp 11A, Cây Xương Rồng..."
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="form-field">
+          <label for="club-topic">Chủ đề bạn quan tâm</label>
+          <select id="club-topic">
+            <option value="Tình bạn &amp; giao tiếp">Tình bạn &amp; giao tiếp</option>
+            <option value="Cảm nắng &amp; rung động tuổi học trò">Cảm nắng &amp; rung động tuổi học trò</option>
+            <option value="Cân bằng học tập &amp; thi cử">Cân bằng học tập &amp; thi cử</option>
+            <option value="Ranh giới &amp; tôn trọng lẫn nhau">Ranh giới &amp; tôn trọng lẫn nhau</option>
+            <option value="Chia sẻ với gia đình / thầy cô">Chia sẻ với gia đình / thầy cô</option>
+            <option value="Chủ đề tâm sự khác">Chủ đề tâm sự khác</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <div class="label-row">
+            <label for="club-content">Nội dung tâm sự hoặc câu hỏi <span aria-hidden="true">*</span></label>
+            <span class="field-counter" id="club-counter">0 / 600</span>
+          </div>
+          <textarea
+            id="club-content"
+            rows="4"
+            maxlength="600"
+            placeholder="Viết điều bạn muốn chia sẻ hoặc nhờ CLB Tâm lý lắng nghe..."
+            required
+          ></textarea>
+          <p class="field-error" id="club-error" role="alert" hidden></p>
+        </div>
+
+        <footer class="modal__footer">
+          <button type="button" class="btn btn--ghost" id="btn-cancel-modal">Hủy</button>
+          <button type="submit" class="btn btn--primary">Lưu vào Hòm thư CLB</button>
+        </footer>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
