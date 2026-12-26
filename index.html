@@ -275,8 +275,8 @@
             </ul>
           </section>
 
-          <section class="card sheet-card" aria-labelledby="plan-roles-heading">
-            <h2 id="plan-roles-heading" class="block-title">3. Phân công &amp; Kiến trúc hệ thống</h2>
+          <section class="card sheet-card" aria-labelledby="plan-arch-heading">
+            <h2 id="plan-arch-heading" class="block-title">Kiến trúc hệ thống (Không dùng Database)</h2>
             <ul class="bullet-list">
               <li><strong>Giao diện (HTML/CSS):</strong> Bố cục 2 cột, 4 tab điều hướng không tải lại trang, tông màu hồng pastel sáng dịu mắt trên cả điện thoại và máy tính.</li>
               <li><strong>Tương tác (Vanilla JS):</strong> Quản lý phiên chat, 10 thẻ cẩm nang, Hòm thư CLB bằng <code>localStorage</code>, lọc XSS đầu vào/đầu ra.</li>
@@ -285,6 +285,28 @@
             </ul>
           </section>
         </div>
+
+        <section class="sheet-block" aria-labelledby="plan-members-heading">
+          <div class="block-head-flex">
+            <div>
+              <h2 id="plan-members-heading" class="block-title">3. Thành viên thực hiện — Nhóm 3</h2>
+              <p class="block-sub">Danh sách 11 thành viên Nhóm 3 tham gia thực hiện sản phẩm Bài 12.</p>
+            </div>
+          </div>
+          <ul class="member-grid">
+            <li class="member-pill"><span class="member-pill__num">01</span><span class="member-pill__name">Lương Ngọc Huế Anh</span></li>
+            <li class="member-pill"><span class="member-pill__num">02</span><span class="member-pill__name">Nguyễn Quỳnh Giao</span></li>
+            <li class="member-pill"><span class="member-pill__num">03</span><span class="member-pill__name">Nguyễn Phương Thùy</span></li>
+            <li class="member-pill"><span class="member-pill__num">04</span><span class="member-pill__name">Trương Trần Gia Nghi</span></li>
+            <li class="member-pill"><span class="member-pill__num">05</span><span class="member-pill__name">Võ Trần Ánh Ngọc</span></li>
+            <li class="member-pill"><span class="member-pill__num">06</span><span class="member-pill__name">Nguyễn Bảo Trân</span></li>
+            <li class="member-pill"><span class="member-pill__num">07</span><span class="member-pill__name">Lê Thùy Dương</span></li>
+            <li class="member-pill"><span class="member-pill__num">08</span><span class="member-pill__name">Phạm Quốc Đạt</span></li>
+            <li class="member-pill"><span class="member-pill__num">09</span><span class="member-pill__name">Nguyễn Đức Minh Tuấn</span></li>
+            <li class="member-pill"><span class="member-pill__num">10</span><span class="member-pill__name">Nguyễn Anh Khoa</span></li>
+            <li class="member-pill"><span class="member-pill__num">11</span><span class="member-pill__name">Đặng Hoàng Hà</span></li>
+          </ul>
+        </section>
 
         <section class="sheet-block" aria-labelledby="plan-tests-heading">
           <div class="block-head-flex">
@@ -398,6 +420,10 @@
       </div>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <p>Sản phẩm Bài 12 – Dự án AI • Thực hiện bởi Nhóm 3</p>
+  </footer>
 
   <!-- MODAL: GỬI CÂU HỎI CHO CLB TÂM LÝ -->
   <div class="modal-backdrop" id="club-modal-backdrop" hidden>
