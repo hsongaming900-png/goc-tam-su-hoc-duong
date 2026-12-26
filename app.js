@@ -320,6 +320,26 @@
     return dateObj.toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' });
   }
 
+  function createHeartBubbleIcon() {
+    const svgNS = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('class', 'icon-heart-bubble');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('aria-hidden', 'true');
+
+    const outline = document.createElementNS(svgNS, 'path');
+    outline.setAttribute('class', 'hb-outline');
+    outline.setAttribute('d', 'M21 11.5a8.5 8.5 0 0 1-12.56 7.47L3 20.5l1.53-5.44A8.5 8.5 0 1 1 21 11.5Z');
+
+    const heart = document.createElementNS(svgNS, 'path');
+    heart.setAttribute('class', 'hb-heart');
+    heart.setAttribute('d', 'M12.5 15.2c-.2 0-.4-.07-.56-.21-2.14-1.85-3.24-2.99-3.24-4.44a2.1 2.1 0 0 1 3.8-1.22 2.1 2.1 0 0 1 3.8 1.22c0 1.45-1.1 2.59-3.24 4.44-.16.14-.36.21-.56.21Z');
+
+    svg.appendChild(outline);
+    svg.appendChild(heart);
+    return svg;
+  }
+
   function appendMessage({ role, text, isError = false }) {
     const row = document.createElement('div');
     row.className = `msg-row ${role === 'user' ? 'msg-row--user' : 'msg-row--bot'}${isError ? ' msg-row--error' : ''}`;
@@ -328,7 +348,7 @@
       const av = document.createElement('div');
       av.className = 'msg-avatar';
       av.setAttribute('aria-hidden', 'true');
-      av.textContent = 'G';
+      av.appendChild(createHeartBubbleIcon());
       row.appendChild(av);
     }
 
@@ -361,7 +381,7 @@
     const av = document.createElement('div');
     av.className = 'msg-avatar';
     av.setAttribute('aria-hidden', 'true');
-    av.textContent = 'G';
+    av.appendChild(createHeartBubbleIcon());
     row.appendChild(av);
 
     const bubble = document.createElement('div');
